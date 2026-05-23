@@ -1,2 +1,2 @@
 backend:
-    cd apps/backend && uv run fastapi dev
+    cd apps/backend/src/teambuilder_backend && uv run fastapi dev
