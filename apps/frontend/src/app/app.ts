@@ -1,19 +1,26 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { HttpClient, HttpClientModule } from '@angular/common/http';
 import { CommonModule } from '@angular/common';
+
+export interface Pokemon {
+  id: number;
+  name: string;
+  types: string[];
+}
 
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet, HttpClientModule, CommonModule],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {
-  pokemon = signal<any | null>(null);
+  protected readonly title = signal('frontend');
+  pokemon = signal<Pokemon | null>(null);
   error = signal<string | null>(null);
 
-  constructor(private http: HttpClient) { }
+  private http = inject(HttpClient);
 
   fetchPokemon(id: string) {
     this.error.set(null);
@@ -23,11 +30,11 @@ export class App {
       return;
     }
     const url = `http://localhost:8000/pokemon?id=${encodeURIComponent(id)}`;
-    this.http.get(url).subscribe({
-      next: (res) => this.pokemon.set(res as any),
-      error: (err) => {
-        this.error.set(err?.error?.detail || 'Error fetching pokemon');
-      }
+    this.http.get<Pokemon>(url).subscribe({
+      next: (res: Pokemon) => this.pokemon.set(res),
+      error: () => {
+        this.error.set('Error fetching pokemon');
+      },
     });
   }
 }

@@ -1,15 +1,19 @@
 <main>
-    <h1>Pokémon Lookup</h1>
-    <label for="pid">Pokémon ID:</label>
-    <input id="pid" #idInput type="number" />
-    <button (click)="fetchPokemon(idInput.value)">Submit</button>
+  <h1>Pokémon Lookup</h1>
+  <label for="pid">Pokémon ID:</label>
+  <input id="pid" #idInput type="number" />
+  <button (click)="fetchPokemon(idInput.value)">Submit</button>
 
-    <div *ngIf="pokemon() as p">
-        <h2>{{ p.name }} ({{ p.id }})</h2>
-        <p>Types: {{ p.types.join(', ') }}</p>
+  @if (pokemon()) {
+    <div>
+      <h2>{{ pokemon()!.name }} ({{ pokemon()!.id }})</h2>
+      <p>Types: {{ pokemon()!.types.join(', ') }}</p>
     </div>
+  }
 
-    <div *ngIf="error()" class="error">{{ error() }}</div>
+  @if (error()) {
+    <div class="error">{{ error() }}</div>
+  }
 
-    <router-outlet></router-outlet>
+  <router-outlet></router-outlet>
 </main>

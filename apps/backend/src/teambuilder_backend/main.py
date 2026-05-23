@@ -14,6 +14,7 @@ app.add_middleware(
 
 app.include_router(pokemon_router)
 
+
 @app.get("/")
 def read_root():
     return {"message": "Hello from teambuilder-backend (src)!"}
