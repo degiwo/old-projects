@@ -1,0 +1,4 @@
+id,name,types,hp,attack,defense,special_attack,special_defense,speed,moves
+25,Pikachu,Electric,35,55,40,50,50,90,Thunder Shock;Quick Attack
+150,Mewtwo,Psychic,106,110,90,154,90,130,Psystrike;Shadow Ball
+6,Charizard,Fire/Flying,78,84,78,109,85,100,Flamethrower;Fly
