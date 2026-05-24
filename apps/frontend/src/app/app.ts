@@ -45,6 +45,12 @@ export class App {
   searchError = signal<string | null>(null);
   searching = signal(false);
 
+  // Sorting & pagination state
+  sortColumn = signal<'name' | 'id' | 'total'>('name');
+  sortDirection = signal<'asc' | 'desc'>('asc');
+  pageSize = signal<number>(25);
+  pageIndex = signal<number>(0); // zero-based
+
   private http = inject(HttpClient);
 
   fetchPokemon(id: string) {
@@ -68,6 +74,7 @@ export class App {
     this.searchError.set(null);
     this.pokemons.set([]);
     this.searching.set(true);
+    this.pageIndex.set(0); // reset to first page
 
     const params: string[] = [];
     if (typesCsv) {
@@ -96,5 +103,57 @@ export class App {
         this.searching.set(false);
       },
     });
+  }
+
+  // Helpers for sorting/pagination
+  private totalStats(p: Pokemon): number {
+    const s = p.stats;
+    return s.hp + s.attack + s.defense + s.special_attack + s.special_defense + s.speed;
+  }
+
+  changeSort(column: 'name' | 'id' | 'total') {
+    if (this.sortColumn() === column) {
+      // toggle
+      this.sortDirection.set(this.sortDirection() === 'asc' ? 'desc' : 'asc');
+    } else {
+      this.sortColumn.set(column);
+      this.sortDirection.set('asc');
+    }
+  }
+
+  displayedPokemons(): Pokemon[] {
+    const arr = [...this.pokemons()];
+    const col = this.sortColumn();
+    const dir = this.sortDirection();
+    arr.sort((a, b) => {
+      let cmp = 0;
+      if (col === 'name') {
+        cmp = a.name.localeCompare(b.name);
+      } else if (col === 'id') {
+        cmp = a.id - b.id;
+      } else if (col === 'total') {
+        cmp = this.totalStats(a) - this.totalStats(b);
+      }
+      return dir === 'asc' ? cmp : -cmp;
+    });
+    const start = this.pageIndex() * this.pageSize();
+    return arr.slice(start, start + this.pageSize());
+  }
+
+  totalPages(): number {
+    return Math.max(1, Math.ceil(this.pokemons().length / this.pageSize()));
+  }
+
+  nextPage() {
+    if (this.pageIndex() < this.totalPages() - 1) this.pageIndex.set(this.pageIndex() + 1);
+  }
+
+  prevPage() {
+    if (this.pageIndex() > 0) this.pageIndex.set(this.pageIndex() - 1);
+  }
+
+  setPageSize(size: number) {
+    this.pageSize.set(size);
+    this.pageIndex.set(0);
   }
 }

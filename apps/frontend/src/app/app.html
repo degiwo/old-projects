@@ -85,33 +85,59 @@
 
     @if (pokemons().length > 0) {
       <h3>Results ({{ pokemons().length }})</h3>
-      <ul>
-        @for (p of pokemons(); track p.id) {
-          <li>
-            <h4>{{ p.name }} ({{ p.id }})</h4>
-            <p>Types: {{ p.types.join(', ') }}</p>
-            <p>
-              Total stats:
-              {{
-                p.stats.hp +
-                  p.stats.attack +
-                  p.stats.defense +
-                  p.stats.special_attack +
-                  p.stats.special_defense +
-                  p.stats.speed
-              }}
-            </p>
-            <details>
-              <summary>Movepool</summary>
-              <ul>
-                @for (m of p.movepool; track m.name) {
-                  <li>{{ m.name }} — {{ m.type }} {{ m.category }}</li>
-                }
-              </ul>
-            </details>
-          </li>
-        }
-      </ul>
+
+      <div class="table-controls">
+        <div class="pagination-controls">
+          <button (click)="prevPage()" [disabled]="pageIndex() === 0">Prev</button>
+          <span>Page {{ pageIndex() + 1 }} / {{ totalPages() }}</span>
+          <button (click)="nextPage()" [disabled]="pageIndex() >= totalPages() - 1">Next</button>
+        </div>
+      </div>
+
+      <table class="results-table">
+        <thead>
+          <tr>
+            <th (click)="changeSort('name')">
+              Name
+              <span class="sort-indicator">{{
+                sortColumn() === 'name' ? (sortDirection() === 'asc' ? '▲' : '▼') : ''
+              }}</span>
+            </th>
+            <th (click)="changeSort('id')">
+              ID
+              <span class="sort-indicator">{{
+                sortColumn() === 'id' ? (sortDirection() === 'asc' ? '▲' : '▼') : ''
+              }}</span>
+            </th>
+            <th>Types</th>
+            <th (click)="changeSort('total')">
+              Total Stats
+              <span class="sort-indicator">{{
+                sortColumn() === 'total' ? (sortDirection() === 'asc' ? '▲' : '▼') : ''
+              }}</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (p of displayedPokemons(); track p.id) {
+            <tr>
+              <td>{{ p.name }}</td>
+              <td>{{ p.id }}</td>
+              <td>{{ p.types.join(', ') }}</td>
+              <td>
+                {{
+                  p.stats.hp +
+                    p.stats.attack +
+                    p.stats.defense +
+                    p.stats.special_attack +
+                    p.stats.special_defense +
+                    p.stats.speed
+                }}
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
     } @else {
       <p>No results found.</p>
     }
