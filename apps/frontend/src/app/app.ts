@@ -3,10 +3,30 @@ import { RouterOutlet } from '@angular/router';
 import { HttpClient, HttpClientModule } from '@angular/common/http';
 import { CommonModule } from '@angular/common';
 
+export interface Move {
+  name: string;
+  type: string;
+  category: string;
+  power?: number | null;
+  accuracy?: number | null;
+  pp?: number | null;
+}
+
+export interface Stats {
+  hp: number;
+  attack: number;
+  defense: number;
+  special_attack: number;
+  special_defense: number;
+  speed: number;
+}
+
 export interface Pokemon {
   id: number;
   name: string;
   types: string[];
+  stats: Stats;
+  movepool: Move[];
 }
 
 @Component({

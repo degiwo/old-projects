@@ -8,6 +8,45 @@
     <div>
       <h2>{{ pokemon()!.name }} ({{ pokemon()!.id }})</h2>
       <p>Types: {{ pokemon()!.types.join(', ') }}</p>
+      <h3>Stats</h3>
+      <table>
+        <tr>
+          <td>HP</td>
+          <td>{{ pokemon()!.stats.hp }}</td>
+        </tr>
+        <tr>
+          <td>Attack</td>
+          <td>{{ pokemon()!.stats.attack }}</td>
+        </tr>
+        <tr>
+          <td>Defense</td>
+          <td>{{ pokemon()!.stats.defense }}</td>
+        </tr>
+        <tr>
+          <td>Sp. Attack</td>
+          <td>{{ pokemon()!.stats.special_attack }}</td>
+        </tr>
+        <tr>
+          <td>Sp. Defense</td>
+          <td>{{ pokemon()!.stats.special_defense }}</td>
+        </tr>
+        <tr>
+          <td>Speed</td>
+          <td>{{ pokemon()!.stats.speed }}</td>
+        </tr>
+      </table>
+
+      <h3>Movepool</h3>
+      <ul>
+        @for (m of pokemon()!.movepool; track m.name) {
+          <li>
+            <strong>{{ m.name }}</strong> — {{ m.type }} {{ m.category }}
+            <span>(Power: {{ m.power }})</span>
+            <span> Accuracy: {{ m.accuracy }}%</span>
+            <span> PP: {{ m.pp }}</span>
+          </li>
+        }
+      </ul>
     </div>
   }
 
