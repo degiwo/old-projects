@@ -13,4 +13,5 @@ run-frontend:
 check-frontend:
     cd apps/frontend && \
     npm run lint --fix && \
-    npx prettier . --write
+    npx prettier . --write && \
+    ng test
