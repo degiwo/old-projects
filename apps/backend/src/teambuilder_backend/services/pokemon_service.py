@@ -1,4 +1,5 @@
 from teambuilder_backend.models.pokemon import Pokemon, Stats, Move
+from typing import Iterable
 
 _POKEMONS = [
     Pokemon(
@@ -82,3 +83,53 @@ def get_pokemon_by_name(name: str) -> Pokemon | None:
         if p.name.lower() == name.lower():
             return p
     return None
+
+
+def _total_base_stats(pokemon: Pokemon) -> int:
+    s = pokemon.stats
+    return s.hp + s.attack + s.defense + s.special_attack + s.special_defense + s.speed
+
+
+def _matches_types(pokemon: Pokemon, requested: Iterable[str]) -> bool:
+    if not requested:
+        return True
+    req = {t.lower() for t in requested}
+    ptypes = {t.lower() for t in pokemon.types}
+    # match any (OR)
+    return bool(ptypes & req)
+
+
+def _has_move_substring(pokemon: Pokemon, substring: str) -> bool:
+    if not substring:
+        return True
+    needle = substring.lower()
+    for m in pokemon.movepool:
+        if needle in (m.name or "").lower():
+            return True
+    return False
+
+
+def filter_pokemons(
+    types: list[str] | None = None,
+    min_total_stat: int | None = None,
+    has_move: str | None = None,
+) -> list[Pokemon]:
+    """Filter pokemons by the provided criteria.
+
+    Semantics (MVP):
+    - types: list of type names, match any (OR)
+    - min_total_stat: sum of all base stats >= value
+    - has_move: case-insensitive substring match on move name
+    """
+    out: list[Pokemon] = []
+    for p in _POKEMONS:
+        if not _matches_types(p, types):
+            continue
+        if min_total_stat is not None:
+            if _total_base_stats(p) < min_total_stat:
+                continue
+        if has_move is not None and has_move.strip() != "":
+            if not _has_move_substring(p, has_move):
+                continue
+        out.append(p)
+    return out

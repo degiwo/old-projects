@@ -1,58 +1,121 @@
 <main>
   <h1>Pokémon Lookup</h1>
-  <label for="pid">Pokémon ID:</label>
-  <input id="pid" #idInput type="number" />
-  <button (click)="fetchPokemon(idInput.value)">Submit</button>
 
-  @if (pokemon()) {
-    <div>
-      <h2>{{ pokemon()!.name }} ({{ pokemon()!.id }})</h2>
-      <p>Types: {{ pokemon()!.types.join(', ') }}</p>
-      <h3>Stats</h3>
-      <table>
-        <tr>
-          <td>HP</td>
-          <td>{{ pokemon()!.stats.hp }}</td>
-        </tr>
-        <tr>
-          <td>Attack</td>
-          <td>{{ pokemon()!.stats.attack }}</td>
-        </tr>
-        <tr>
-          <td>Defense</td>
-          <td>{{ pokemon()!.stats.defense }}</td>
-        </tr>
-        <tr>
-          <td>Sp. Attack</td>
-          <td>{{ pokemon()!.stats.special_attack }}</td>
-        </tr>
-        <tr>
-          <td>Sp. Defense</td>
-          <td>{{ pokemon()!.stats.special_defense }}</td>
-        </tr>
-        <tr>
-          <td>Speed</td>
-          <td>{{ pokemon()!.stats.speed }}</td>
-        </tr>
-      </table>
+  <section>
+    <h2>Search by ID/Name</h2>
+    <label for="pid">Pokémon ID:</label>
+    <input id="pid" #idInput type="number" />
+    <button (click)="fetchPokemon(idInput.value)">Submit</button>
 
-      <h3>Movepool</h3>
+    @if (pokemon()) {
+      <div>
+        <h2>{{ pokemon()!.name }} ({{ pokemon()!.id }})</h2>
+        <p>Types: {{ pokemon()!.types.join(', ') }}</p>
+        <h3>Stats</h3>
+        <table>
+          <tr>
+            <td>HP</td>
+            <td>{{ pokemon()!.stats.hp }}</td>
+          </tr>
+          <tr>
+            <td>Attack</td>
+            <td>{{ pokemon()!.stats.attack }}</td>
+          </tr>
+          <tr>
+            <td>Defense</td>
+            <td>{{ pokemon()!.stats.defense }}</td>
+          </tr>
+          <tr>
+            <td>Sp. Attack</td>
+            <td>{{ pokemon()!.stats.special_attack }}</td>
+          </tr>
+          <tr>
+            <td>Sp. Defense</td>
+            <td>{{ pokemon()!.stats.special_defense }}</td>
+          </tr>
+          <tr>
+            <td>Speed</td>
+            <td>{{ pokemon()!.stats.speed }}</td>
+          </tr>
+        </table>
+
+        <h3>Movepool</h3>
+        <ul>
+          @for (m of pokemon()!.movepool; track m.name) {
+            <li>
+              <strong>{{ m.name }}</strong> — {{ m.type }} {{ m.category }}
+              <span>(Power: {{ m.power }})</span>
+              <span> Accuracy: {{ m.accuracy }}%</span>
+              <span> PP: {{ m.pp }}</span>
+            </li>
+          }
+        </ul>
+      </div>
+    }
+
+    @if (error()) {
+      <div class="error">{{ error() }}</div>
+    }
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Search by Criteria</h2>
+    <label for="types">Types (comma-separated):</label>
+    <input id="types" #typesInput type="text" placeholder="Fire, Water" />
+
+    <label for="minstat">Min total stat:</label>
+    <input id="minstat" #minStatInput type="number" />
+
+    <label for="hasmove">Has move (substring):</label>
+    <input id="hasmove" #hasMoveInput type="text" />
+
+    <button (click)="searchByCriteria(typesInput.value, minStatInput.value, hasMoveInput.value)">
+      Search
+    </button>
+
+    @if (searching()) {
+      <div>Searching…</div>
+    }
+
+    @if (searchError()) {
+      <div class="error">{{ searchError() }}</div>
+    }
+
+    @if (pokemons().length > 0) {
+      <h3>Results ({{ pokemons().length }})</h3>
       <ul>
-        @for (m of pokemon()!.movepool; track m.name) {
+        @for (p of pokemons(); track p.id) {
           <li>
-            <strong>{{ m.name }}</strong> — {{ m.type }} {{ m.category }}
-            <span>(Power: {{ m.power }})</span>
-            <span> Accuracy: {{ m.accuracy }}%</span>
-            <span> PP: {{ m.pp }}</span>
+            <h4>{{ p.name }} ({{ p.id }})</h4>
+            <p>Types: {{ p.types.join(', ') }}</p>
+            <p>
+              Total stats:
+              {{
+                p.stats.hp +
+                  p.stats.attack +
+                  p.stats.defense +
+                  p.stats.special_attack +
+                  p.stats.special_defense +
+                  p.stats.speed
+              }}
+            </p>
+            <details>
+              <summary>Movepool</summary>
+              <ul>
+                @for (m of p.movepool; track m.name) {
+                  <li>{{ m.name }} — {{ m.type }} {{ m.category }}</li>
+                }
+              </ul>
+            </details>
           </li>
         }
       </ul>
-    </div>
-  }
-
-  @if (error()) {
-    <div class="error">{{ error() }}</div>
-  }
+    } @else {
+      <p>No results found.</p>
+    }
+  </section>
 
   <router-outlet></router-outlet>
 </main>
