@@ -26,3 +26,15 @@ class Pokemon(BaseModel):
     stats: Stats
     movepool: list[Move] = []
     first_split: str | None = None
+
+
+class PokemonSummary(BaseModel):
+    """Lightweight view of a Pokemon used for search results.
+
+    Excludes movepool to reduce payload size.
+    """
+    id: int
+    name: str
+    types: list[str] = []
+    stats: Stats
+    first_split: str | None = None

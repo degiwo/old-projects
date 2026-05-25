@@ -1,5 +1,5 @@
 from fastapi import APIRouter, HTTPException, Query
-from teambuilder_backend.models.pokemon import Pokemon
+from teambuilder_backend.models.pokemon import Pokemon, PokemonSummary
 from teambuilder_backend.services.pokemon_service import (
     get_pokemon_by_id,
     get_pokemon_by_name,
@@ -26,7 +26,7 @@ def get_pokemon(
     return p
 
 
-@router.get("/pokemon/search", response_model=list[Pokemon])
+@router.get("/pokemon/search", response_model=list[PokemonSummary])
 def search_pokemon(
     types: list[str] | None = Query(
         None, description="Filter by one or more types (match any)"
@@ -47,4 +47,7 @@ def search_pokemon(
     results = filter_pokemons(
         types=types, min_total_stat=min_total_stat, has_move=has_move, split=split
     )
-    return results[offset : offset + limit]
+    page = results[offset : offset + limit]
+    # Map to summary model to exclude movepool from search responses
+    summaries = [PokemonSummary(**p.dict(exclude={"movepool"})) for p in page]
+    return summaries
