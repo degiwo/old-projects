@@ -1,9 +1,69 @@
 from __future__ import annotations
 from pathlib import Path
 import csv
+import re
 from typing import List
 
-from teambuilder_backend.models.pokemon import Pokemon, Stats
+from teambuilder_backend.models.pokemon import Pokemon, Stats, Move
+
+
+def load_movepool_from_data_dir(data_dir: str | Path) -> dict:
+    """Parse movepool_level.csv and return mapping name -> list[Move].
+
+    Only move names are preserved; learning metadata (level/Evo) is ignored per plan.
+    """
+    data_dir = Path(data_dir)
+    csv_path = data_dir / "movepool_level.csv"
+    if not csv_path.exists():
+        return {}
+
+    out: dict = {}
+    with csv_path.open(encoding="utf-8") as f:
+        movepool_reader = csv.DictReader(f, delimiter=";")
+        # Expecting header: Name;Move 1;Move 2;...;Move 26 (some may be empty)
+        for row in movepool_reader:
+            try:
+                name = (row.get("Name") or row.get("name") or "").strip()
+                if not name:
+                    continue
+
+                # Initialize containers for this pokemon if needed
+                if name not in out:
+                    out[name] = []
+                    _seen: set[str] = set()
+                else:
+                    _seen = {m.name for m in out[name]}
+
+                # Collect up to 26 move columns, accept variants like 'Move 1' or 'Move1'
+                for i in range(1, 27):
+                    move_val = None
+                    for key in (f"Move {i}", f"Move{i}", f"move {i}", f"move{i}", f"MOVE {i}"):
+                        v = (row.get(key) or "").strip()
+                        if v:
+                            move_val = v
+                            break
+                    if not move_val:
+                        continue
+
+                    # normalize whitespace
+                    mname = " ".join(move_val.split())
+                    if mname in _seen:
+                        continue
+                    _seen.add(mname)
+                    out[name].append(
+                        Move(
+                            name=mname,
+                            type="",
+                            category="",
+                            power=None,
+                            accuracy=None,
+                            pp=None,
+                        )
+                    )
+            except Exception:
+                # skip malformed rows
+                continue
+    return out
 
 
 def load_from_data_dir(data_dir: str | Path) -> List[Pokemon]:
@@ -15,6 +75,8 @@ def load_from_data_dir(data_dir: str | Path) -> List[Pokemon]:
     csv_path = data_dir / "pokemon_stats.csv"
     if not csv_path.exists():
         return []
+
+    movepools = load_movepool_from_data_dir(data_dir)
 
     out: List[Pokemon] = []
     id_counter = 1
@@ -42,18 +104,26 @@ def load_from_data_dir(data_dir: str | Path) -> List[Pokemon]:
                     speed=int(row.get("SPE") or 0),
                 )
 
+                move = Move(
+                    name="Tackle",
+                    type="Normal",
+                    category="Physical",
+                    power=40,
+                    accuracy=100,
+                    pp=35,
+                )
                 p = Pokemon(
                     id=id_counter,
                     name=name,
                     types=types,
                     stats=stats,
-                    movepool=[],
+                    movepool=movepools.get(name, [])
                 )
                 out.append(p)
                 id_counter += 1
-            except Exception:
-                # skip malformed rows
-                continue
+            except Exception as e:
+                print(e)
+                raise
 
     return out
 
