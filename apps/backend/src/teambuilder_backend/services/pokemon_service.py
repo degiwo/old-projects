@@ -1,4 +1,4 @@
-from teambuilder_backend.models.pokemon import Pokemon, Stats, Move
+from teambuilder_backend.models.pokemon import Pokemon
 from typing import Iterable
 
 _POKEMONS: list[Pokemon] = []

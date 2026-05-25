@@ -33,6 +33,7 @@ class PokemonSummary(BaseModel):
 
     Excludes movepool to reduce payload size.
     """
+
     id: int
     name: str
     types: list[str] = []

@@ -38,7 +38,8 @@ def search_pokemon(
         None, description="Case-insensitive substring match on move name"
     ),
     split: str | None = Query(
-        None, description="Case-insensitive substring match on first_split (where first found)"
+        None,
+        description="Case-insensitive substring match on first_split (where first found)",
     ),
     limit: int = Query(50, ge=1, le=500),
     offset: int = Query(0, ge=0),

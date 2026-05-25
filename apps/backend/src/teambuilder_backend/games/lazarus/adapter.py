@@ -1,7 +1,6 @@
 from __future__ import annotations
 from pathlib import Path
 import csv
-import re
 from typing import List
 
 from teambuilder_backend.models.pokemon import Pokemon, Stats, Move
@@ -37,7 +36,13 @@ def load_movepool_from_data_dir(data_dir: str | Path) -> dict:
                 # Collect up to 26 move columns, accept variants like 'Move 1' or 'Move1'
                 for i in range(1, 27):
                     move_val = None
-                    for key in (f"Move {i}", f"Move{i}", f"move {i}", f"move{i}", f"MOVE {i}"):
+                    for key in (
+                        f"Move {i}",
+                        f"Move{i}",
+                        f"move {i}",
+                        f"move{i}",
+                        f"MOVE {i}",
+                    ):
                         v = (row.get(key) or "").strip()
                         if v:
                             move_val = v
@@ -107,7 +112,7 @@ def load_from_data_dir(data_dir: str | Path) -> List[Pokemon]:
 
                 types = [
                     t.strip()
-                    for t in ((row.get("Type1") or "") , (row.get("Type2") or ""))
+                    for t in ((row.get("Type1") or ""), (row.get("Type2") or ""))
                     if t and t.strip()
                 ]
 
@@ -120,21 +125,13 @@ def load_from_data_dir(data_dir: str | Path) -> List[Pokemon]:
                     speed=int(row.get("SPE") or 0),
                 )
 
-                move = Move(
-                    name="Tackle",
-                    type="Normal",
-                    category="Physical",
-                    power=40,
-                    accuracy=100,
-                    pp=35,
-                )
                 p = Pokemon(
                     id=id_counter,
                     name=name,
                     types=types,
                     stats=stats,
                     movepool=movepools.get(name, []),
-                    first_split=split_map.get(name)
+                    first_split=split_map.get(name),
                 )
                 out.append(p)
                 id_counter += 1
