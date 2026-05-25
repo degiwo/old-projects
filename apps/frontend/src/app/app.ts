@@ -41,6 +41,10 @@ export class App {
   pokemon = signal<Pokemon | null>(null);
   error = signal<string | null>(null);
 
+  // Duplicate search state (independent second search)
+  pokemon2 = signal<Pokemon | null>(null);
+  error2 = signal<string | null>(null);
+
   // New signals for criteria search
   pokemons = signal<Pokemon[]>([]);
   searchError = signal<string | null>(null);
@@ -66,6 +70,23 @@ export class App {
       next: (res: Pokemon) => this.pokemon.set(res),
       error: () => {
         this.error.set('Error fetching pokemon');
+      },
+    });
+  }
+
+  // Handler for the duplicated independent search box
+  fetchPokemon2(id: string) {
+    this.error2.set(null);
+    this.pokemon2.set(null);
+    if (!id) {
+      this.error2.set('Please provide an id');
+      return;
+    }
+    const url = `http://localhost:8000/pokemon?id=${encodeURIComponent(id)}`;
+    this.http.get<Pokemon>(url).subscribe({
+      next: (res: Pokemon) => this.pokemon2.set(res),
+      error: () => {
+        this.error2.set('Error fetching pokemon');
       },
     });
   }
