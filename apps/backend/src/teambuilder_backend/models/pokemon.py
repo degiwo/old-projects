@@ -25,3 +25,4 @@ class Pokemon(BaseModel):
     types: list[str] = []
     stats: Stats
     movepool: list[Move] = []
+    first_split: str | None = None

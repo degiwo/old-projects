@@ -46,10 +46,21 @@ def _has_move_substring(pokemon: Pokemon, substring: str) -> bool:
     return False
 
 
+def _matches_split(pokemon: Pokemon, substring: str) -> bool:
+    """Case-insensitive substring match against pokemon.first_split."""
+    if not substring:
+        return True
+    needle = substring.lower()
+    if not getattr(pokemon, "first_split", None):
+        return False
+    return needle in (pokemon.first_split or "").lower()
+
+
 def filter_pokemons(
     types: list[str] | None = None,
     min_total_stat: int | None = None,
     has_move: str | None = None,
+    split: str | None = None,
 ) -> list[Pokemon]:
     """Filter pokemons by the provided criteria.
 
@@ -57,6 +68,7 @@ def filter_pokemons(
     - types: list of type names, match any (OR)
     - min_total_stat: sum of all base stats >= value
     - has_move: case-insensitive substring match on move name
+    - split: case-insensitive substring match on Pokemon.first_split
     """
     out: list[Pokemon] = []
     for p in _POKEMONS:
@@ -67,6 +79,9 @@ def filter_pokemons(
                 continue
         if has_move is not None and has_move.strip() != "":
             if not _has_move_substring(p, has_move):
+                continue
+        if split is not None and split.strip() != "":
+            if not _matches_split(p, split):
                 continue
         out.append(p)
     return out

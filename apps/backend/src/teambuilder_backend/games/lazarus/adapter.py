@@ -77,6 +77,22 @@ def load_from_data_dir(data_dir: str | Path) -> List[Pokemon]:
         return []
 
     movepools = load_movepool_from_data_dir(data_dir)
+    # parse pokemon_location.csv to get earliest Split per pokemon (first occurrence wins)
+    split_map: dict[str, str] = {}
+    loc_csv = data_dir / "pokemon_location.csv"
+    if loc_csv.exists():
+        with loc_csv.open(encoding="utf-8") as f:
+            loc_reader = csv.DictReader(f, delimiter=";")
+            for row in loc_reader:
+                try:
+                    pname = (row.get("Pokemon") or row.get("pokemon") or "").strip()
+                    split = (row.get("Split") or "").strip()
+                    if not pname:
+                        continue
+                    if pname not in split_map and split:
+                        split_map[pname] = split
+                except Exception:
+                    continue
 
     out: List[Pokemon] = []
     id_counter = 1
@@ -117,7 +133,8 @@ def load_from_data_dir(data_dir: str | Path) -> List[Pokemon]:
                     name=name,
                     types=types,
                     stats=stats,
-                    movepool=movepools.get(name, [])
+                    movepool=movepools.get(name, []),
+                    first_split=split_map.get(name)
                 )
                 out.append(p)
                 id_counter += 1
