@@ -1,0 +1,540 @@
+Name;Type1;Type2;HP;ATK;DEF;SPA;SPD;SPE;Ability 1;Ability 2;Hidden Ability;Evolution
+Rowlet;Grass;Flying;68;55;55;50;50;42;Overgrow;Long Reach;Fluffy;
+Dartrix;Grass;Flying;78;75;75;70;70;52;Overgrow;Long Reach;Fluffy;Lv. 17
+Decidueye;Grass;Ghost;78;107;75;94;100;76;Overgrow;Long Reach;Fluffy;Lv. 34, Night
+Litten;Fire;;45;65;40;60;40;70;Blaze;Rivalry;Intimidate;
+Torracat;Fire;;65;85;50;80;50;90;Blaze;Rivalry;Intimidate;Lv. 17
+Incineroar;Fire;Dark;95;115;90;80;90;60;Blaze;Rivalry;Intimidate;Lv. 34
+Popplio;Water;;50;54;54;66;56;40;Torrent;Liquid Voice;Propeller Tail;
+Brionne;Water;;60;69;69;91;81;50;Torrent;Liquid Voice;Propeller Tail;Lv. 17
+Primarina;Water;Fairy;80;74;74;126;116;60;Torrent;Liquid Voice;Propeller Tail;Lv. 34
+Chespin;Grass;;56;61;65;48;45;38;Overgrow;Long Reach;Spiked Shell;
+Quilladin;Grass;;61;78;95;56;58;57;Overgrow;Long Reach;Spiked Shell;Lv. 16
+Chesnaught;Grass;Fighting;88;107;122;74;75;64;Overgrow;Long Reach;Spiked Shell;Lv. 36
+Fennekin;Fire;;40;45;40;62;60;60;Blaze;Magician;Tangling Hair;
+Braixen;Fire;;59;59;58;90;70;73;Blaze;Magician;Tangling Hair;Lv. 16
+Delphox;Fire;Psychic;85;69;72;114;100;94;Blaze;Magician;Tangling Hair;Lv. 36
+Froakie;Water;;41;56;40;62;44;71;Torrent;Water Bubble;Protean;
+Frogadier;Water;;54;63;52;83;56;97;Torrent;Water Bubble;Protean;Lv. 16
+Greninja;Water;Dark;72;95;67;103;71;122;Torrent;Water Bubble;Protean;Lv. 36
+Sprigatito;Grass;;40;61;54;45;45;65;Overgrow;Unnerve;Protean;
+Floragato;Grass;;61;80;63;60;63;83;Overgrow;Unnerve;Protean;Lv. 16
+Meowscarada;Grass;Dark;76;110;70;81;70;123;Overgrow;Unnerve;Protean;Lv. 36
+Fuecoco;Fire;;67;45;59;63;40;36;Blaze;Unaware;Dry Skin;
+Crocalor;Fire;;81;55;78;90;58;49;Blaze;Unaware;Dry Skin;Lv. 16
+Skeledirge;Fire;Ghost;104;75;100;110;75;66;Blaze;Unaware;Dry Skin;Lv. 36
+Quaxly;Water;;55;65;45;50;45;50;Torrent;Strong Legs;Moxie;
+Quaxwell;Water;;70;85;65;65;60;65;Torrent;Strong Legs;Moxie;Lv. 16
+Quaquaval;Water;Fighting;85;125;85;75;75;85;Torrent;Strong Legs;Moxie;Lv. 36
+Pansage;Grass;Normal;50;58;53;58;53;64;Gluttony;Cud Chew;Overgrow;
+Simisage;Grass;Normal;75;103;63;98;63;103;Gluttony;Cud Chew;Overgrow;Leaf Stone
+Pansear;Fire;Normal;50;58;53;58;53;64;Gluttony;Cud Chew;Blaze;
+Simisear;Fire;Normal;82;93;63;103;63;101;Gluttony;Cud Chew;Blaze;Fire Stone
+Panpour;Water;Normal;50;58;53;58;53;64;Gluttony;Cud Chew;Torrent;
+Simipour;Water;Normal;75;103;63;103;63;98;Gluttony;Cud Chew;Torrent;Water Stone
+Lillipup;Normal;;45;60;45;25;45;55;Vital Spirit;Pickup;Run Away;
+Herdier;Normal;;65;80;65;35;65;60;Intimidate;Sand Rush;Scrappy;Lv. 16
+Stoutland;Normal;;105;110;90;45;90;80;Intimidate;Sand Rush;Scrappy;Lv. 32
+Pikipek;Normal;Flying;35;75;30;30;30;65;Keen Eye;Skill Link;Pickup;
+Trumbeak;Normal;Flying;55;85;50;40;50;75;Keen Eye;Skill Link;Pickup;Lv. 14
+Toucannon;Normal;Flying;80;120;75;75;75;60;Keen Eye;Skill Link;Sheer Force;Lv. 30
+Ducklett;Water;Flying;62;44;50;44;50;55;Keen Eye;Big Pecks;Drizzle;
+Swanna;Water;Flying;85;92;63;92;63;98;Intimidate;Big Pecks;Drizzle;Lv. 31
+Hoppip;Grass;Flying;35;35;40;35;55;50;Chlorophyll;Leaf Guard;Hospitality;
+Skiploom;Grass;Flying;65;45;50;45;65;80;Chlorophyll;Leaf Guard;Hospitality;Lv. 18
+Jumpluff;Grass;Flying;85;55;85;55;100;100;Chlorophyll;Leaf Guard;Hospitality;Lv. 27
+Nincada;Bug;Ground;31;45;90;30;30;40;Compound Eyes;Shed Skin;Run Away;
+Ninjask;Bug;Dark;61;90;55;50;50;160;Speed Boost;Sharpness;Infiltrator;Lv. 20
+Shedinja;Bug;Ghost;1;90;45;30;30;40;Wonder Guard;;;Lv. 20, empty party slot, Pok�Ball
+Grubbin;Bug;;47;62;45;55;45;46;Swarm;;Swarm;
+Charjabug;Bug;Electric;57;72;95;70;75;31;Battery;;Battery;Lv. 20
+Vikavolt;Bug;Electric;77;80;90;135;75;43;Levitate;;Speed Boost;Thunder Stone
+Paras;Bug;Grass;35;70;55;45;55;25;Effect Spore;Damp;Poison Touch;
+Parasect;Bug;Ghost;80;95;85;60;85;30;Effect Spore;Damp;Poison Touch;Lv. 24
+Phanpy;Ground;;90;60;65;40;50;40;Pickup;Stamina;Sand Veil;
+Donphan;Ground;;110;120;120;60;60;50;Sturdy;Stamina;Sand Veil;Lv. 25
+Snom;Ice;Bug;30;25;35;45;30;20;Shield Dust;;Ice Scales;
+Frosmoth;Ice;Bug;90;65;60;125;90;75;Shield Dust;;Ice Scales;Ice Stone
+Cubone;Ground;;50;50;95;40;50;35;Rock Head;Skill Link;Battle Armor;
+Marowak;Ground;;75;80;110;50;85;45;Rock Head;Skill Link;Battle Armor;Lv. 28, Day
+Mudbray;Ground;;70;100;70;45;55;45;Own Tempo;Stamina;Inner Focus;
+Mudsdale;Ground;;100;125;100;55;85;35;Own Tempo;Stamina;Inner Focus;Lv. 30
+Mareep;Electric;;55;40;40;65;45;35;Static;Illuminate;Dazzling;
+Flaaffy;Electric;;70;55;55;80;60;45;Static;Illuminate;Dazzling;Lv. 15
+Ampharos;Electric;;90;75;85;115;90;55;Static;Illuminate;Dazzling;Lv. 30
+Applin;Grass;Dragon;40;40;80;40;40;20;Ripen;Gluttony;Bulletproof;
+Flapple;Grass;Dragon;70;114;80;95;60;91;Ripen;Gluttony;Poison Touch;Tart Apple
+Appletun;Grass;Dragon;125;85;85;100;85;30;Ripen;Gluttony;Thick Layers;Sweet Apple
+Dipplin;Grass;Dragon;90;80;110;95;80;40;Supersweet Syrup;Gluttony;Sticky Hold;Syrupy Apple
+Hydrapple;Grass;Dragon;116;80;110;120;80;44;Supersweet Syrup;Regenerator;Sticky Hold;Lv. 40
+Cutiefly;Bug;Fairy;40;45;40;55;40;84;Honey Gather;Shield Dust;Sweet Veil;
+Ribombee;Bug;Fairy;60;55;60;95;70;124;Honey Gather;Shield Dust;Sweet Veil;Lv. 25
+Grimer;Poison;;80;80;50;40;50;25;Stench;Sticky Hold;Poison Touch;
+Muk;Poison;;110;105;75;65;100;50;Stench;Sticky Hold;Poison Touch;Lv. 34
+Wurmple;Bug;;45;45;35;20;30;20;Shield Dust;;Run Away;
+Silcoon;Bug;;50;35;55;25;25;15;Shed Skin;;;Lv. 7
+Beautifly;Bug;Flying;60;50;60;115;70;85;Swarm;;Rivalry;Lv. 10
+Cascoon;Bug;;50;35;55;25;25;15;Shed Skin;;;Lv. 7
+Dustox;Bug;Poison;80;65;90;50;90;65;Unaware;;Compound Eyes;Lv. 10
+Tropius;Grass;Flying;109;93;91;93;87;42;Thick Layers;Solar Power;Harvest;
+Ralts;Psychic;Fairy;28;25;25;45;35;40;Synchronize;Trace;Telepathy;
+Kirlia;Psychic;Fairy;38;35;35;65;55;50;Synchronize;Trace;Telepathy;Lv. 20
+Gardevoir;Psychic;Fairy;68;65;65;125;115;80;Synchronize;Trace;Telepathy;Lv. 30
+Gallade;Psychic;Fighting;68;125;65;65;115;80;Steadfast;Sharpness;Justified;Dawn Stone
+Eevee;Normal;;55;55;50;45;65;55;Run Away;Adaptability;Anticipation;
+Vaporeon;Water;;135;65;65;110;95;65;Water Absorb;Adaptability;Piscivore;Water Stone
+Jolteon;Electric;;65;95;65;115;65;130;Volt Absorb;Adaptability;Strong Legs;Thunder Stone
+Flareon;Fire;;75;130;60;95;110;65;Fur Coat;Adaptability;Strong Legs;Fire Stone
+Espeon;Psychic;;75;65;60;130;95;110;Synchronize;Adaptability;Magic Bounce;Sun Stone
+Umbreon;Dark;;95;70;110;65;130;65;Synchronize;Adaptability;Inner Focus;Moon Stone
+Leafeon;Grass;;70;110;130;60;70;95;Leaf Guard;Adaptability;Chlorophyll;Leaf Stone
+Glaceon;Ice;;65;60;110;130;95;75;Snow Cloak;Adaptability;Ice Body;Ice Stone
+Sylveon;Fairy;;105;65;65;110;130;60;Cute Charm;Adaptability;Pixilate;Shiny Stone
+Skiddo;Grass;;76;65;53;62;57;52;Sap Sipper;Grass Pelt;Seed Sower;
+Gogoat;Grass;Ground;133;104;67;97;81;64;Sap Sipper;Grass Pelt;Seed Sower;Lv. 30
+Murkrow;Dark;Flying;65;85;42;85;42;91;Insomnia;Super Luck;Prankster;
+Honchkrow;Dark;Flying;100;125;52;105;52;71;Moxie;Super Luck;Prankster;Dusk Stone
+Oricorio Baile;Fire;Flying;76;70;70;103;75;106;Dancer;;;
+Sandshrew;Ground;;50;75;85;20;30;40;Sand Veil;Sand Rush;Earth Eater;
+Sandslash;Ground;;85;100;110;45;55;65;Sand Veil;Sand Rush;Earth Eater;Lv. 22
+Sandile;Ground;Dark;50;72;35;35;35;65;Intimidate;Moxie;Anger Point;
+Krokorok;Ground;Dark;60;82;45;45;45;74;Intimidate;Moxie;Anger Point;Lv. 29
+Krookodile;Ground;Dark;100;122;80;65;70;92;Intimidate;Moxie;Anger Point;Lv. 40
+Nosepass;Rock;;30;45;135;45;90;30;Sturdy;Magnet Pull;Sand Force;
+Probopass;Rock;Steel;60;50;145;80;150;40;Sturdy;Magnet Pull;Sand Force;Thunder Stone
+Mawile;Steel;Fairy;55;85;95;50;75;55;Hyper Cutter;Intimidate;Huge Power;
+Rockruff;Rock;;45;65;40;30;40;60;Keen Eye;Vital Spirit;Steadfast;
+Lycanroc;Rock;;75;125;70;55;65;117;Keen Eye;Strong Jaw;Steadfast;Lv. 25, Day
+Vullaby;Dark;Flying;70;55;75;45;65;60;Regenerator;Overcoat;Weak Armor;
+Mandibuzz;Dark;Flying;115;85;110;35;95;70;Regenerator;Overcoat;Weak Armor;Lv. 34
+Woobat;Psychic;Flying;70;45;43;55;43;72;Unaware;Harvest;Simple;
+Swoobat;Psychic;Flying;77;67;55;87;60;114;Unaware;Harvest;Simple;Lv. 24
+Aron;Steel;Rock;50;70;100;40;40;30;Sturdy;Rock Head;Heavy Metal;
+Lairon;Steel;Rock;60;90;140;50;50;40;Sturdy;Rock Head;Dragon's Maw;Lv. 28
+Aggron;Steel;Rock;70;110;180;60;60;50;Sturdy;Rock Head;Dragon's Maw;Lv. 42
+Timburr;Fighting;;75;80;55;25;35;35;Guts;Sheer Force;Iron Fist;
+Gurdurr;Fighting;;85;105;85;40;50;40;Guts;Sheer Force;Iron Fist;Lv. 25
+Conkeldurr;Fighting;;105;140;95;55;65;45;Guts;Sheer Force;Iron Fist;Linking Cord
+Klawf;Rock;;70;100;115;35;55;75;Anger Shell;Shell Armor;Regenerator;
+Poliwag;Water;;40;50;40;40;40;90;Water Absorb;Damp;Swift Swim;
+Poliwhirl;Water;;65;65;65;50;50;90;Water Absorb;Damp;Swift Swim;Lv. 25
+Poliwrath;Water;Fighting;95;110;95;65;90;70;Water Absorb;Damp;Swift Swim;Water Stone
+Politoed;Water;Normal;100;75;75;95;100;70;Water Absorb;Damp;Drizzle;King`s Rock
+Pumpkaboo;Ghost;Grass;49;66;75;44;55;51;Tangling Hair;Frisk;Insomnia;
+Gourgeist;Ghost;Grass;75;90;122;58;75;84;Tangling Hair;Frisk;Insomnia;Linking Cord
+Shroomish;Grass;;60;40;60;40;60;35;Effect Spore;Poison Heal;Quick Feet;
+Breloom;Grass;Fighting;60;130;80;55;66;79;Effect Spore;Poison Heal;Technician;Lv. 23
+Heracross;Bug;Fighting;85;125;95;40;95;80;Swarm;Guts;Moxie;
+Shuppet;Ghost;Normal;54;75;45;63;43;45;Insomnia;Frisk;Cursed Body;
+Banette;Ghost;Normal;74;115;75;53;73;75;Insomnia;Frisk;Cursed Body;Lv. 28
+Aipom;Normal;;55;70;55;40;55;85;Technician;Pickup;Skill Link;
+Ambipom;Normal;;75;100;66;60;66;115;Technician;Pickup;Skill Link;Lv. knows Double Hit
+Bounsweet;Grass;;42;30;38;30;38;32;Leaf Guard;Oblivious;Sweet Veil;
+Steenee;Grass;;52;45;48;40;48;62;Leaf Guard;Oblivious;Sweet Veil;Lv. 18
+Tsareena;Grass;;72;120;98;45;98;97;Leaf Guard;Queenly Majesty;Strong Legs;Lv. knows Stomp
+Wooper;Water;Ground;60;45;45;25;25;15;Damp;Water Absorb;Unaware;
+Quagsire;Water;Ground;115;85;85;65;65;35;Damp;Water Absorb;Unaware;Lv. 20
+Clodsire;Poison;Ground;130;75;60;45;100;20;Poison Point;Water Absorb;Unaware;Lv. 20
+Toedscool;Ground;Grass;40;40;35;60;100;70;Mycelium Might;;Effect Spore;
+Toedscruel;Ground;Grass;85;70;65;85;120;100;Mycelium Might;;Effect Spore;Lv. 30
+Blitzle;Electric;;45;65;32;50;37;76;Lightning Rod;Motor Drive;Sap Sipper;
+Zebstrika;Electric;;85;110;63;80;63;116;Lightning Rod;Motor Drive;Sap Sipper;Lv. 27
+Hoothoot;Normal;Flying;60;30;30;41;56;50;Analytic;Keen Eye;Tinted Lens;
+Noctowl;Ghost;Flying;100;50;55;86;101;65;Shadow Tag;Keen Eye;Tinted Lens;Lv. 20
+Mienfoo;Fighting;;45;85;50;55;50;65;Inner Focus;Regenerator;Reckless;
+Mienshao;Fighting;;65;127;60;85;75;108;Inner Focus;Regenerator;Reckless;Lv. 40
+Flittle;Psychic;;40;35;40;55;44;71;Anticipation;Frisk;Speed Boost;
+Espathra;Psychic;;95;60;70;101;74;101;Opportunist;Frisk;Speed Boost;Lv. 30
+Vulpix;Fire;Fairy;38;41;40;65;60;65;Flash Fire;;Drought;
+Ninetales;Fire;Fairy;73;76;75;101;96;100;Flash Fire;;Drought;Fire Stone
+Honedge;Steel;Ghost;45;80;100;35;37;28;No Guard;;;
+Doublade;Steel;Ghost;59;110;150;45;49;35;No Guard;;;Lv. 32
+Aegislash;Steel;Ghost;60;50;140;50;140;60;Stance Change;;;Dusk Stone
+Dwebble;Bug;Rock;50;65;85;35;35;55;Sturdy;Shell Armor;Weak Armor;
+Crustle;Bug;Rock;75;110;125;65;75;45;Sturdy;Shell Armor;Weak Armor;Lv. 30
+Minior;Rock;Flying;60;70;120;60;120;60;Shields Down;;;
+Gastly;Ghost;Poison;30;35;30;100;35;80;Levitate;;;
+Haunter;Ghost;Poison;45;50;45;115;55;95;Levitate;;;Lv. 25
+Gengar;Ghost;Poison;60;65;60;130;75;110;Levitate;;;Linking Cord
+Baltoy;Ground;Psychic;50;40;55;40;70;55;Levitate;;Hustle;
+Claydol;Ground;Psychic;75;65;105;70;120;75;Levitate;;Huge Power;Lv. 36
+Salandit;Poison;Fire;48;44;40;71;40;77;Corrosion;;Oblivious;
+Salazzle;Poison;Fire;68;74;60;111;60;117;Corrosion;;Oblivious;Lv. 33, Female
+Finizen;Water;;70;65;40;45;40;75;Water Veil;;Water Veil;
+Palafin;Water;;100;80;72;53;62;100;Zero to Hero;;Iron Fist;Lv. 38
+Togepi;Fairy;;35;20;65;40;65;20;Serene Grace;;Super Luck;
+Togetic;Fairy;Flying;65;40;85;80;105;40;Serene Grace;;Super Luck;Lv. 20
+Togekiss;Fairy;Flying;95;50;95;120;115;80;Serene Grace;;Super Luck;Shiny Stone
+Cherubi;Grass;;45;35;45;62;53;35;Chlorophyll;;Chlorophyll;
+Cherrim;Grass;Fire;70;60;80;97;88;85;Flower Gift;;Drought;Lv. 25
+Houndour;Dark;Fire;45;60;30;80;50;70;Unnerve;Flash Fire;Dark Aura;
+Houndoom;Dark;Fire;75;90;50;110;80;100;Unnerve;Flash Fire;Dark Aura;Lv. 24
+Omanyte;Rock;Water;35;50;100;80;55;35;Skill Link;Shell Armor;Weak Armor;
+Omastar;Rock;Water;70;80;125;95;70;55;Skill Link;Shell Armor;Weak Armor;Lv. 40
+Kabuto;Rock;Water;30;80;90;55;45;55;Sharpness;Battle Armor;Weak Armor;
+Kabutops;Rock;Water;60;120;105;60;70;80;Sharpness;Battle Armor;Weak Armor;Lv. 40
+Skorupi;Poison;Bug;40;80;90;30;65;55;Battle Armor;Sniper;Anger Shell;
+Drapion;Poison;Dark;80;100;110;60;75;95;Battle Armor;Sniper;Anger Shell;Lv. 40
+Spinarak;Bug;Poison;40;60;40;40;40;30;Swarm;Insomnia;Sniper;
+Ariados;Bug;Poison;90;100;70;60;70;40;Swarm;Insomnia;Sniper;Lv. 22
+Onix;Rock;Ground;35;60;160;30;45;70;Rock Head;Sturdy;Weak Armor;
+Steelix;Steel;Ground;75;85;200;55;65;30;Rock Head;Strong Jaw;Sand Stream;Metal Coat
+Komala;Normal;;95;115;85;55;95;65;Comatose;;Cheek Pouch;
+Wingull;Water;Flying;40;30;30;55;30;85;Keen Eye;Hydration;Rain Dish;
+Pelipper;Water;Flying;75;50;100;95;75;65;Keen Eye;Drizzle;Rain Dish;Lv. 25
+Stantler;Normal;;73;85;62;95;65;85;Intimidate;Sap Sipper;Frisk;
+Wyrdeer;Normal;Psychic;103;100;72;110;75;65;Intimidate;Sap Sipper;Analytic;Lv. after Psyshield Bash 20x
+Snorunt;Ice;;50;50;50;50;50;50;Inner Focus;Ice Body;Moody;
+Glalie;Ice;;90;90;100;70;90;80;Strong Jaw;Ice Body;Moody;Lv. 32
+Froslass;Ice;Ghost;80;75;70;100;71;124;Snow Cloak;Ice Scales;Cursed Body;Dawn Stone
+Spheal;Ice;Water;75;45;50;55;50;25;Thick Layers;Fur Coat;Ice Scales;
+Sealeo;Ice;Water;95;60;70;80;70;45;Thick Layers;Fur Coat;Ice Scales;Lv. 24
+Walrein;Ice;Water;120;85;90;100;90;65;Thick Layers;Fur Coat;Ice Scales;Lv. 44
+Seel;Water;Ice;70;45;55;45;65;45;Thick Layers;Ice Scales;Ice Body;
+Dewgong;Water;Ice;115;75;80;75;90;65;Thick Layers;Ice Scales;Ice Body;Lv. 34
+Bronzor;Steel;Psychic;57;24;86;24;86;23;Levitate;Heatproof;Heavy Metal;
+Bronzong;Steel;Psychic;67;79;121;89;121;33;Levitate;Heatproof;Heavy Metal;Lv. 33
+Cufant;Steel;Normal;72;80;49;40;49;40;Sheer Force;Long Reach;Heavy Metal;
+Copperajah;Steel;Normal;122;130;74;75;69;30;Sheer Force;Long Reach;Heavy Metal;Lv. 34
+Zorua;Dark;;40;65;40;80;40;65;Illusion;;Fluffy;
+Zoroark;Dark;;60;105;60;120;60;115;Illusion;;Fluffy;Lv. 30
+Sneasel;Dark;Ice;55;95;55;35;75;115;Inner Focus;Keen Eye;Pickpocket;
+Weavile;Dark;Ice;70;120;65;45;85;125;Pressure;;Pickpocket;Razor Claw
+Sneasler;Fighting;Poison;80;130;60;40;80;120;Pressure;Unburden;Poison Touch;Razor Claw
+Tyrunt;Rock;Dragon;58;89;77;45;45;48;Strong Jaw;;Sturdy;
+Tyrantrum;Rock;Dragon;92;121;119;59;59;71;Strong Jaw;;Rock Head;Lv. 34, Day
+Amaura;Rock;Ice;77;59;50;67;63;46;Refrigerate;;Prism Armor;
+Aurorus;Rock;Ice;128;72;82;99;92;48;Refrigerate;;Prism Armor;Lv. 34, Night
+Meowth;Normal;;40;50;35;45;40;90;Pickup;Technician;Unnerve;
+Persian;Normal;;75;80;65;75;70;115;Limber;Technician;Unnerve;Lv. 27
+Perrserker;Steel;;75;120;120;50;65;50;Battle Armor;Tough Claws;Steely Spirit;Lv. 27
+Pachirisu;Electric;;60;45;70;75;110;95;Fur Coat;Pickup;Volt Absorb;
+Chikorita;Grass;;50;49;65;49;65;45;Overgrow;Thick Layers;Triage;
+Bayleef;Grass;;80;62;80;63;75;55;Overgrow;Thick Layers;Triage;Lv. 16
+Meganium;Grass;Fairy;100;82;100;83;100;80;Overgrow;Thick Layers;Triage;Lv. 32
+Cyndaquil;Fire;;39;52;48;60;50;65;Blaze;Flash Fire;Stamina;
+Quilava;Fire;;58;64;63;80;70;80;Blaze;Flash Fire;Stamina;Lv. 14
+Typhlosion;Fire;Ground;83;90;88;103;95;100;Blaze;Flash Fire;Stamina;Lv. 36
+Totodile;Water;;50;70;64;44;48;43;Torrent;Strong Jaw;Sheer Force;
+Croconaw;Water;;65;90;80;59;63;58;Torrent;Strong Jaw;Sheer Force;Lv. 18
+Feraligatr;Water;Dark;90;121;100;79;88;72;Torrent;Strong Jaw;Sheer Force;Lv. 30
+Jangmo-o;Dragon;;45;55;65;45;55;45;Bulletproof;Overcoat;Rough Skin;
+Hakamo-o;Dragon;Fighting;65;75;90;65;70;65;Bulletproof;Overcoat;Rough Skin;Lv. 24
+Kommo-o;Dragon;Fighting;85;110;125;100;105;85;Bulletproof;Overcoat;Rough Skin;Lv. 45
+Hawlucha;Fighting;Flying;78;92;75;74;63;118;Limber;Unburden;Mold Breaker;
+Sizzlipede;Fire;Bug;50;65;45;50;50;45;Flash Fire;White Smoke;Flame Body;
+Centiskorch;Fire;Bug;105;115;70;85;90;60;Flash Fire;White Smoke;Flame Body;Lv. 28
+Cranidos;Rock;;67;125;40;30;30;58;Mold Breaker;Rock Head;Sheer Force;
+Rampardos;Rock;;97;165;60;65;50;58;Mold Breaker;Rock Head;Sheer Force;Lv. 30
+Shieldon;Rock;Steel;40;47;118;37;88;30;Sturdy;Rock Head;Soundproof;
+Bastiodon;Rock;Steel;75;67;168;37;128;30;Sturdy;Rock Head;Soundproof;Lv. 30
+Spiritomb;Ghost;Dark;60;92;108;92;108;35;Pressure;Infiltrator;Prankster;
+Yamper;Electric;;59;45;50;40;50;26;Ball Fetch;Competitive;Rattled;
+Boltund;Electric;;74;95;60;90;60;121;Strong Jaw;Competitive;Tough Claws;Lv. 25
+Pawmi;Electric;;45;50;20;40;25;60;Static;Natural Cure;Iron Fist;
+Pawmo;Electric;Fighting;60;76;40;50;50;74;Volt Absorb;Natural Cure;Iron Fist;Lv. 20
+Pawmot;Electric;Fighting;75;115;74;70;60;96;Volt Absorb;Natural Cure;Iron Fist;Lv. after 1000 Steps as Follower
+Shroodle;Poison;Normal;40;65;35;40;35;75;Unburden;Pickpocket;Prankster;
+Grafaiai;Poison;Normal;73;95;70;78;72;112;Unburden;Poison Touch;Prankster;Lv. 28
+Buizel;Water;;55;65;35;60;30;85;Swift Swim;Water Veil;Propeller Tail;
+Floatzel;Water;;85;115;65;90;60;115;Swift Swim;Water Veil;Propeller Tail;Lv. 26
+Stunky;Poison;Dark;68;63;52;41;41;74;Stench;Aftermath;Keen Eye;
+Skuntank;Poison;Dark;113;93;67;71;61;84;Stench;Aftermath;Keen Eye;Lv. 34
+Wattrel;Electric;Flying;40;40;35;55;40;70;Wind Power;Volt Absorb;Competitive;
+Kilowattrel;Electric;Flying;70;70;60;105;60;125;Wind Power;Volt Absorb;Competitive;Lv. 25
+Tauros;Normal;;75;110;95;40;70;110;Intimidate;Anger Point;Sheer Force;
+Cyclizar;Dragon;Normal;70;95;70;85;70;121;Shed Skin;;Regenerator;
+Wimpod;Bug;Water;25;35;40;20;30;80;Wimp Out;;Defeatist;
+Golisopod;Bug;Water;75;125;140;60;90;40;Emergency Exit;;Anger Shell;Lv. 30
+Pichu;Electric;;20;40;15;35;35;60;Static;;Lightning Rod;
+Pikachu;Electric;;35;55;40;50;50;90;Static;;Lightning Rod;Lv. 15
+Raichu;Electric;;80;85;55;90;80;120;Static;;Lightning Rod;Thunder Stone
+Mimikyu;Ghost;Fairy;65;80;90;50;105;96;Disguise;;;
+Ponyta;Fire;;50;85;55;65;65;90;Run Away;Flash Fire;Flame Body;
+Rapidash;Fire;;65;100;70;80;80;115;Run Away;Flash Fire;Flame Body;Lv. 30
+Corsola;Water;Rock;65;55;95;65;95;35;Skill Link;Natural Cure;Regenerator;
+Cursola;Ghost;Rock;70;95;50;145;130;20;Weak Armor;;Perish Body;Lv. 34
+Finneon;Water;Fairy;49;39;56;59;61;66;Swift Swim;Storm Drain;Dazzling;
+Lumineon;Water;Fairy;79;59;76;79;86;91;Swift Swim;Storm Drain;Dazzling;Lv. 26
+Wailmer;Water;;130;70;35;70;35;60;Water Veil;Oblivious;Liquid Voice;
+Wailord;Water;;170;85;45;95;45;60;Water Veil;Oblivious;Liquid Voice;Lv. 40
+Tentacool;Water;Poison;40;40;35;50;100;70;Clear Body;Liquid Ooze;Rain Dish;
+Tentacruel;Water;Poison;80;70;65;80;130;100;Clear Body;Liquid Ooze;Rain Dish;Lv. 30
+Clauncher;Water;;50;53;62;58;63;44;Mega Launcher;;;
+Clawitzer;Water;;76;73;88;120;89;54;Mega Launcher;;;Lv. 37
+Scyther;Bug;Flying;70;110;80;55;80;105;Swarm;Technician;Steadfast;
+Scizor;Bug;Steel;70;130;100;55;80;65;Swarm;Technician;Light Metal;Metal Coat
+Kleavor;Bug;Rock;70;135;100;45;75;75;Swarm;Technician;Sharpness;Black Augurite
+Stufful;Normal;Fighting;70;75;50;45;50;50;Fluffy;Reckless;Cute Charm;
+Bewear;Normal;Fighting;120;125;80;55;60;60;Fluffy;Reckless;Unnerve;Lv. 27
+Dreepy;Dragon;Ghost;28;60;30;40;30;82;Clear Body;Infiltrator;Cursed Body;
+Drakloak;Dragon;Ghost;68;90;50;60;50;102;Clear Body;Infiltrator;Cursed Body;Lv. 28
+Dragapult;Dragon;Ghost;88;120;75;100;75;142;Clear Body;Infiltrator;Cursed Body;Lv. 48
+Togedemaru;Electric;Steel;85;98;83;40;73;96;Spiked Shell;Lightning Rod;Sturdy;
+Crabrawler;Fighting;;47;82;72;27;47;63;Hyper Cutter;Iron Fist;Anger Point;
+Crabominable;Fighting;Ice;102;132;87;62;67;43;Hyper Cutter;Iron Fist;Anger Point;Ice Stone
+Lileep;Rock;Grass;71;41;77;61;87;23;Suction Cups;;Storm Drain;
+Cradily;Rock;Grass;96;81;97;81;107;43;Suction Cups;;Storm Drain;Lv. 40
+Anorith;Rock;Bug;50;95;50;40;50;75;Battle Armor;;Water Bubble;
+Armaldo;Rock;Bug;85;125;100;70;80;45;Battle Armor;;Water Bubble;Lv. 40
+Dedenne;Electric;Fairy;72;58;62;91;87;101;Cheek Pouch;Pixilate;Transistor;
+Chatot;Normal;Flying;76;65;45;102;62;101;Keen Eye;Big Pecks;Vocalist;
+Meditite;Fighting;Psychic;40;40;55;50;65;60;Telepathy;;Pure Power;
+Medicham;Fighting;Psychic;80;63;75;72;78;82;Telepathy;;Pure Power;Lv. 33
+Drowzee;Psychic;;60;48;45;43;90;42;Insomnia;Forewarn;Nasty Surprise;
+Hypno;Psychic;Dark;90;73;70;73;115;67;Insomnia;Forewarn;Nasty Surprise;Lv. 26
+Ekans;Poison;Dark;35;60;44;40;54;55;Intimidate;Shed Skin;Strong Jaw;
+Arbok;Poison;Dark;70;95;74;65;79;80;Intimidate;Shed Skin;Strong Jaw;Lv. 22
+Basculin Red;Water;;70;102;65;80;55;98;Reckless;Adaptability;Mold Breaker;
+Basculegion?;Water;Ghost;120;112;65;80;75;78;Swift Swim;Adaptability;Mold Breaker;Lv. after 294 Recoil Dmg, Male
+Pancham;Fighting;;67;82;62;46;48;43;Iron Fist;Mold Breaker;Scrappy;
+Pangoro;Fighting;Dark;95;124;78;69;71;58;Iron Fist;Mold Breaker;Scrappy;Lv. 30, w/ Dark Type in Party
+Skrelp;Poison;Water;50;60;60;60;60;30;Poison Point;Poison Touch;Adaptability;
+Dragalge;Poison;Dragon;65;80;90;97;123;39;Poison Point;Poison Touch;Adaptability;Lv. 37
+Gothita;Psychic;;45;30;50;55;65;45;Frisk;Competitive;Shadow Tag;
+Gothorita;Psychic;;60;45;70;75;85;55;Frisk;Competitive;Shadow Tag;Lv. 27
+Gothitelle;Psychic;;75;55;95;100;110;65;Frisk;Competitive;Shadow Tag;Lv. 41
+Solosis;Psychic;;45;30;40;105;50;20;Overcoat;Magic Guard;Regenerator;
+Duosion;Psychic;;65;40;50;125;60;30;Overcoat;Magic Guard;Regenerator;Lv. 27
+Reuniclus;Psychic;;120;65;75;125;85;30;Overcoat;Magic Guard;Regenerator;Lv. 41
+Litwick;Ghost;Fire;50;30;55;65;55;20;Flash Fire;Flame Body;Infiltrator;
+Lampent;Ghost;Fire;60;40;60;95;60;55;Flash Fire;Flame Body;Infiltrator;Lv. 26
+Chandelure;Ghost;Fire;70;55;90;145;100;80;Flash Fire;Flame Body;Infiltrator;Dusk Stone
+Charcadet;Fire;;40;50;40;50;40;35;Flash Fire;Flame Body;Weak Armor;
+Armarouge;Fire;Psychic;85;60;100;125;80;75;Flash Fire;Mega Launcher;Weak Armor;Auspicious Armor
+Ceruledge;Fire;Ghost;75;125;80;60;100;85;Flash Fire;Sharpness;Weak Armor;Malicious Armor
+Chinchou;Water;Electric;75;38;43;61;56;57;Volt Absorb;Illuminate;Water Absorb;
+Lanturn;Water;Electric;125;58;63;81;76;62;Volt Absorb;Illuminate;Water Absorb;Lv. 27
+Shellder;Water;;30;65;100;45;25;40;Shell Armor;Skill Link;Overcoat;
+Cloyster;Water;Ice;50;95;180;85;50;70;Shell Armor;Skill Link;Overcoat;Water Stone
+Clamperl;Water;;35;64;85;74;55;32;Shell Armor;;Rattled;
+Huntail;Water;Dragon;55;119;105;94;75;57;Intimidate;;Water Veil;Deep Sea Tooth
+Gorebyss;Water;Fairy;75;74;105;114;85;52;Regenerator;;Hydration;Deep Sea Scale
+Flabebe;Fairy;;44;38;39;61;79;42;Flower Veil;;Symbiosis;
+Floette;Fairy;;54;45;47;75;98;52;Flower Veil;;Symbiosis;Lv. 19
+Florges;Fairy;;78;65;68;112;154;75;Flower Veil;;Symbiosis;Shiny Stone
+Igglybuff;Normal;Fairy;90;30;20;40;20;15;Cute Charm;Competitive;Huge Power;
+Jigglypuff;Normal;Fairy;115;45;25;45;25;20;Cute Charm;Competitive;Huge Power;Lv. 12
+Wigglytuff;Normal;Fairy;140;60;50;85;55;45;Cute Charm;Competitive;Huge Power;Moon Stone
+Helioptile;Electric;Normal;44;38;33;61;43;70;Dry Skin;Sand Veil;Solar Power;
+Heliolisk;Electric;Normal;62;55;52;119;94;109;Dry Skin;Sand Veil;Solar Power;Sun Stone
+Falinks;Fighting;Bug;65;100;100;70;60;75;Battle Armor;;Defiant;
+Trapinch;Ground;;45;100;45;45;45;10;Hyper Cutter;Arena Trap;Sheer Force;
+Vibrava;Ground;Dragon;50;75;55;50;55;85;Levitate;;Sheer Force;Lv. 22
+Flygon;Ground;Dragon;80;100;80;85;80;100;Levitate;;Sheer Force;Lv. 45
+Doduo;Ground;Flying;35;85;45;35;35;75;Run Away;Strong Legs;Intimidate;
+Dodrio;Ground;Flying;70;110;70;60;60;110;Run Away;Strong Legs;Intimidate;Lv. 31
+Tinkatink;Fairy;Steel;50;45;45;35;64;58;Mold Breaker;Unaware;Sheer Force;
+Tinkatuff;Fairy;Steel;65;65;65;45;82;78;Mold Breaker;Unaware;Sheer Force;Lv. 22
+Tinkaton;Fairy;Steel;90;75;82;70;105;94;Mold Breaker;Unaware;Sheer Force;Lv. 38
+Scraggy;Dark;Fighting;50;75;70;35;70;48;Shed Skin;Moxie;Intimidate;
+Scrafty;Dark;Fighting;70;95;120;40;120;55;Rock Head;Moxie;Intimidate;Lv. 30
+Gligar;Ground;Flying;75;75;105;35;70;60;Hyper Cutter;Sand Veil;Immunity;
+Gliscor;Ground;Flying;85;95;125;45;90;65;Hyper Cutter;Sand Veil;Poison Heal;Razor Fang
+Torkoal;Fire;;70;85;140;85;70;20;White Smoke;Drought;Shell Armor;
+Numel;Fire;Ground;60;60;40;65;45;35;Oblivious;Simple;Own Tempo;
+Camerupt;Fire;Ground;105;95;70;100;75;40;Magma Armor;Solid Rock;Anger Point;Lv. 33
+Relicanth;Water;Rock;100;90;130;45;85;35;Swift Swim;Rock Head;Ancient Memory;
+Barboach;Water;Ground;50;48;43;46;41;60;Oblivious;Anticipation;Hydration;
+Whiscash;Water;Ground;110;78;73;76;71;60;Oblivious;Anticipation;Hydration;Lv. 30
+Munna;Psychic;;76;25;45;67;55;24;Forewarn;Synchronize;Telepathy;
+Musharna;Psychic;;116;55;85;107;95;29;Forewarn;Synchronize;Telepathy;Moon Stone
+Kecleon;Normal;;75;90;75;60;120;30;Color Change;Protean;Prism Armor;
+Magikarp;Water;;20;10;55;15;20;80;Swift Swim;;Rattled;
+Gyarados;Water;Flying;95;125;79;60;100;81;Intimidate;;Moxie;Lv. 20
+Fomantis;Grass;;50;55;40;50;40;35;Leaf Guard;Contrary;Sharpness;
+Lurantis;Grass;;80;105;95;80;95;45;Leaf Guard;Contrary;Sharpness;Lv. 29, Day
+Oranguru;Normal;Psychic;100;60;80;90;110;60;Inner Focus;Telepathy;Symbiosis;
+Passimian;Normal;Fighting;90;120;95;40;60;95;Receiver;Scrappy;Defiant;
+Zigzagoon;Normal;;38;30;41;30;41;60;Pickup;Gluttony;Quick Feet;
+Linoone;Normal;;78;75;61;50;66;100;Pickup;Gluttony;Quick Feet;Lv. 20
+Obstagoon;Dark;Normal;93;100;101;50;81;95;Reckless;Guts;Defiant;Lv. 35, Night
+Goomy;Dragon;;45;50;35;55;75;40;Sap Sipper;Hydration;Gooey;
+Sliggoo;Dragon;;68;75;53;83;113;60;Sap Sipper;Hydration;Gooey;Lv. 30
+Goodra;Dragon;;90;100;70;110;150;80;Sap Sipper;Hydration;Gooey;Lv. 50, Overworld Rain
+Bruxish;Water;Psychic;68;105;70;70;75;92;Dazzling;Strong Jaw;Wonder Skin;
+Impidimp;Dark;Fairy;45;45;30;55;40;50;Prankster;Frisk;Pickpocket;
+Morgrem;Dark;Fairy;65;60;50;75;60;70;Prankster;Frisk;Pickpocket;Lv. 24
+Grimmsnarl;Dark;Fairy;95;120;75;75;85;60;Prankster;Tangling Hair;Pickpocket;Lv. 42
+Swablu;Flying;Fairy;50;40;65;50;75;50;Natural Cure;Pixilate;Fluffy;
+Altaria;Dragon;Fairy;105;70;85;85;105;80;Natural Cure;Vocalist;Fluffy;Lv. 35
+Mankey;Fighting;;40;80;35;35;45;70;Vital Spirit;Anger Point;Gorilla Tactics;
+Primeape;Fighting;;65;105;60;60;70;95;Vital Spirit;Anger Point;Gorilla Tactics;Lv. 28
+Annihilape;Fighting;Ghost;110;115;80;50;90;90;Vital Spirit;Inner Focus;Gorilla Tactics;Lv. after Rage Fist 20x
+Voltorb;Electric;;40;30;50;55;55;100;Soundproof;Static;Aftermath;
+Electrode;Electric;;60;50;70;80;80;150;Soundproof;Static;Aftermath;Lv. 30
+Lapras;Water;Ice;130;75;80;95;95;60;Water Absorb;Shell Armor;Hydration;
+Girafarig;Normal;Psychic;70;80;65;90;65;85;Inner Focus;Early Bird;Sap Sipper;
+Farigiraf;Normal;Psychic;120;90;70;110;70;60;Cud Chew;Armor Tail;Sap Sipper;Lv. knows Twin Beam
+Bellsprout;Grass;Poison;50;75;35;70;30;40;Chlorophyll;Adaptability;Gluttony;
+Weepinbell;Grass;Poison;65;90;50;85;45;55;Chlorophyll;Adaptability;Gluttony;Lv. 21
+Victreebel;Grass;Poison;80;105;65;100;70;70;Chlorophyll;Adaptability;Gluttony;Leaf Stone
+Magnemite;Electric;Steel;25;35;70;95;55;45;Magnet Pull;Sturdy;Analytic;
+Magneton;Electric;Steel;50;60;95;120;70;70;Magnet Pull;Sturdy;Analytic;Lv. 30
+Magnezone;Electric;Steel;70;70;115;130;90;60;Magnet Pull;Sturdy;Analytic;Thunder Stone
+Cubchoo;Ice;;60;70;40;60;40;35;Snow Cloak;Slush Rush;Fur Coat;
+Beartic;Ice;;100;130;80;70;85;50;Snow Cloak;Slush Rush;Fur Coat;Lv. 37
+Growlithe;Fire;;55;70;45;70;50;60;Intimidate;Flash Fire;Fur Coat;
+Arcanine;Fire;;90;110;75;100;80;100;Intimidate;Flash Fire;Fur Coat;Fire Stone
+Psyduck;Water;;50;52;48;65;50;55;Damp;Cloud Nine;Soundproof;
+Golduck;Water;Psychic;80;77;78;100;80;85;Damp;Cloud Nine;Vocalist;Lv. 27
+Yanma;Bug;Flying;65;65;45;80;45;95;Speed Boost;Compound Eyes;Wind Rider;
+Yanmega;Bug;Dragon;86;86;86;116;56;95;Speed Boost;Tinted Lens;Wind Rider;Lv. knows Ancient Power
+Aerodactyl;Rock;Flying;80;105;65;60;75;130;Rock Head;Pressure;Strong Jaw;
+Remoraid;Water;;35;55;35;80;35;65;Mega Launcher;Sniper;Moody;
+Octillery;Water;Fire;110;95;75;100;75;40;Mega Launcher;Sniper;Moody;Lv. 27
+Rufflet;Normal;Flying;70;83;50;37;50;60;Keen Eye;Sheer Force;Fluffy;
+Braviary;Normal;Flying;100;123;75;57;75;80;Keen Eye;Sheer Force;Fluffy;Lv. 34, Day
+Litleo;Fire;Normal;62;60;58;73;54;72;Moxie;Unnerve;Adaptability;
+Pyroar?;Fire;Normal;96;109;82;68;66;106;Moxie;Unnerve;Adaptability;Lv. 31, Male
+Pyroar?;Fire;Normal;86;68;72;109;76;116;Moxie;Unnerve;Adaptability;Lv. 31, Female
+Natu;Psychic;Flying;40;50;45;70;45;70;Synchronize;Early Bird;Magic Bounce;
+Xatu;Psychic;Flying;75;75;70;100;70;95;Synchronize;Early Bird;Magic Bounce;Lv. 25
+Snover;Grass;Ice;60;62;50;62;60;40;Snow Warning;;Long Reach;
+Abomasnow;Grass;Ice;100;102;75;102;85;60;Snow Warning;;Long Reach;Lv. 36
+Duskull;Ghost;;20;40;90;30;90;25;Levitate;;Frisk;
+Dusclops;Ghost;;50;70;130;60;130;25;Pressure;;Frisk;Lv. 30
+Dusknoir;Ghost;;60;100;135;65;135;45;Pressure;;Frisk;Reaper Cloth
+Swinub;Ice;Ground;60;50;40;30;30;50;Oblivious;Thick Layers;Fur Coat;
+Piloswine;Ice;Ground;110;100;80;60;60;50;Oblivious;Thick Layers;Fur Coat;Lv. 28
+Mamoswine;Ice;Ground;120;130;85;70;70;80;Oblivious;Thick Layers;Fur Coat;Lv. knows Ancient Power
+Corphish;Water;;43;80;65;50;35;35;Hyper Cutter;Shell Armor;Adaptability;
+Crawdaunt;Water;Dark;63;120;100;70;65;55;Hyper Cutter;Shell Armor;Adaptability;Lv. 30
+Comfey;Fairy;Grass;51;52;90;82;110;100;Flower Veil;Triage;Natural Cure;
+Unown;Psychic;;58;82;58;82;58;58;Levitate;;;
+Tirtouga;Water;Rock;54;78;103;53;45;22;Solid Rock;Sturdy;Swift Swim;
+Carracosta;Water;Rock;74;108;133;83;65;32;Solid Rock;Sturdy;Swift Swim;Lv. 33
+Archen;Rock;Flying;55;112;45;74;45;70;Defeatist;;Tangled Feet;
+Archeops;Rock;Flying;75;125;75;100;65;110;Defeatist;;Fluffy;Lv. 33
+Dracozolt;Electric;Dragon;90;100;90;80;70;75;Volt Absorb;Strong Jaw;Sand Stream;
+Arctozolt;Electric;Ice;90;100;90;90;80;55;Volt Absorb;Strong Jaw;Snow Warning;
+Dracovish;Water;Dragon;90;90;100;70;80;75;Water Absorb;Strong Jaw;Drizzle;
+Arctovish;Water;Ice;90;90;100;80;90;55;Water Absorb;Strong Jaw;Snow Warning;
+Type: Null;Normal;;85;85;85;85;85;55;Battle Armor;;;
+Silvally;Normal;;95;95;95;95;95;95;RKS System;;;Lv. 40
+Larvitar;Rock;Ground;50;64;50;45;50;41;Guts;;Earth Eater;
+Pupitar;Rock;Ground;70;84;70;65;70;51;Shed Skin;;Earth Eater;Lv. 30
+Tyranitar;Rock;Dark;100;134;110;95;100;61;Sand Stream;;Earth Eater;Lv. 55
+Dhelmise;Ghost;Grass;80;131;120;76;93;20;Steelworker;;;
+Dratini;Dragon;;41;64;45;50;50;50;Shed Skin;;Marvel Scale;
+Dragonair;Dragon;Water;66;84;70;114;90;76;Shed Skin;;Atmospheric;Lv. 30
+Dragonite;Dragon;Flying;91;134;95;100;100;80;Inner Focus;;Multiscale;Lv. 55
+Raikou;Electric;;90;85;65;115;90;115;Pressure;;Inner Focus;
+Raging Bolt;Electric;Dragon;135;73;91;137;89;75;Protosynthesis;;Protosynthesis;Lv. after Dragon Energy 20x
+Entei;Fire;;115;115;85;90;65;90;Pressure;;Inner Focus;
+Gouging Fire;Fire;Dragon;105;115;131;65;93;91;Protosynthesis;;Protosynthesis;Lv. after Dragon Energy 20x
+Suicune;Water;;100;65;105;90;105;95;Pressure;;Inner Focus;
+Walking Wake;Water;Dragon;99;93;91;125;83;109;Protosynthesis;;Protosynthesis;Lv. after Dragon Energy 20x
+Kyogre;Water;;100;100;90;150;140;90;Drizzle;;;
+Groudon;Ground;;100;150;140;100;90;90;Drought;;;
+Rayquaza;Dragon;Flying;105;150;90;150;90;95;Air Lock;;;
+Ogerpon;Grass;;80;120;84;60;96;110;Defiant;;Embody Aspect (Spe);
+Hisuian Decidueye;Grass;Fighting;93;122;81;75;95;64;Overgrow;Strong Legs;Fluffy;Lv. 34, Day
+Alolan Marowak;Fire;Ghost;75;100;110;40;80;45;Cursed Body;Lightning Rod;Rock Head;Lv. 28, Night
+Alolan Grimer;Poison;Dark;80;80;50;40;50;25;Poison Touch;Gluttony;Power of Alchemy;
+Alolan Muk;Poison;Dark;105;105;85;65;100;45;Poison Touch;Gluttony;Power of Alchemy;Lv. 36
+Oricorio Pom-Pom;Electric;Flying;76;65;70;98;75;116;Dancer;;;
+Oricorio Pa`u;Psychic;Flying;76;65;70;103;90;96;Dancer;;;
+Oricorio Sensu;Ghost;Flying;76;75;70;103;80;96;Dancer;;;
+Alolan Sandshrew;Ice;Steel;50;75;90;10;35;40;Snow Cloak;Slush Rush;Ice Scales;
+Alolan Sandslash;Ice;Steel;80;110;120;25;70;65;Snow Cloak;Slush Rush;Ice Scales;Ice Stone
+Midnight Lycanroc;Rock;Dark;95;115;90;40;85;82;Sturdy;Tough Claws;No Guard;Lv. 25, Night
+Dusk Lycanroc;Rock;Fighting;75;117;80;55;75;105;Tough Claws;Strong Legs;Fur Coat;Lv. 25, Dusk (7-8pm)
+Paldean Wooper;Poison;Ground;55;45;45;25;25;15;Poison Point;Water Absorb;Unaware;
+Alolan Vulpix;Ice;Fairy;38;41;40;60;65;65;Snow Cloak;;Snow Warning;
+Alolan Ninetales;Ice;Fairy;83;67;75;96;100;114;Snow Cloak;;Snow Warning;Ice Stone
+Aegislash Blade;Steel;Ghost;60;140;50;140;50;60;Stance Change;;;Dusk Stone
+Minior Core;Rock;Flying;60;110;65;110;65;120;Shields Down;;;
+Hero Palafin;Water;;100;160;97;106;87;100;Zero to Hero;;;
+Cherrim Sunny;Grass;Fire;70;60;70;112;78;100;Flower Gift;;;Lv. 25
+Hisuian Zorua;Normal;Ghost;35;60;40;85;40;70;Illusion;;Fluffy;
+Hisuian Zoroark;Normal;Ghost;55;100;60;125;70;110;Illusion;;Fluffy;Lv. 30
+Hisuian Sneasel;Poison;Fighting;55;95;55;35;75;115;Inner Focus;Keen Eye;Pickpocket;
+Alolan Meowth;Dark;;40;45;35;50;40;90;Pickup;Technician;Rattled;
+Galarian Meowth;Steel;;50;70;60;40;40;40;Pickup;Tough Claws;Unnerve;
+Alolan Persian;Dark;;85;75;60;80;65;115;Fur Coat;Technician;Rattled;Lv. 27
+Hisuian Typhlosion;Fire;Ghost;83;84;83;129;85;95;Blaze;Frisk;Comatose;Dusk Stone
+Paldean Tauros-C;Fighting;;85;110;105;30;70;100;Intimidate;Anger Point;Cud Chew;
+Paldean Tauros-B;Fighting;Fire;85;110;105;30;70;100;Intimidate;Anger Point;Cud Chew;
+Paldean Tauros-A;Fighting;Water;85;110;105;30;70;100;Intimidate;Anger Point;Cud Chew;
+Spiky-Eared Pichu;Electric;;55;55;65;80;60;115;Static;;Lightning Rod;Can't Evolve
+Alolan Raichu;Electric;Psychic;80;75;66;100;85;104;Surge Surfer;;Levitate;Shiny Stone
+Galarian Ponyta;Psychic;;50;85;55;65;65;90;Run Away;Pastel Veil;Anticipation;
+Galarian Rapidash;Psychic;Fairy;65;100;70;80;80;115;Run Away;Pastel Veil;Anticipation;Lv. 30
+Galarian Corsola;Ghost;Rock;60;55;100;65;100;30;Weak Armor;;Cursed Body;
+Basculin Blue?;Water;;70;102;65;80;55;98;Rock Head;Adaptability;Mold Breaker;
+Basculin White;Water;;70;92;65;80;55;98;Rattled;Adaptability;Mold Breaker;
+Basculegion?;Water;Ghost;125;90;65;92;80;78;Swift Swim;Adaptability;Mold Breaker;Lv. after 294 Recoil Dmg, Female
+Eternal Flower Floette;Fairy;;74;65;67;125;128;92;Flower Veil;;Symbiosis;
+Galarian Zigzagoon;Dark;Normal;38;30;41;30;41;60;Pickup;Gluttony;Quick Feet;
+Galarian Linoone;Dark;Normal;78;70;61;50;61;100;Pickup;Gluttony;Quick Feet;Lv. 20
+Hisuian Sliggoo;Dragon;Steel;58;75;83;83;113;40;Sap Sipper;Shell Armor;Gooey;Metal Coat
+Hisuian Goodra;Dragon;Steel;80;100;100;110;150;60;Sap Sipper;Shell Armor;Gooey;Lv. 50, Overworld Rain
+Hisuian Voltorb;Electric;Grass;45;30;50;60;55;90;Seed Sower;Static;Aftermath;
+Hisuian Electrode;Electric;Grass;60;45;70;95;80;140;Seed Sower;Static;Aftermath;Leaf Stone
+Hisuian Growlithe;Fire;Rock;60;75;45;65;50;55;Intimidate;Rock Head;Fur Coat;
+Hisuian Arcanine;Fire;Rock;95;115;80;95;80;90;Intimidate;Rock Head;Fur Coat;Fire Stone
+Hisuian Braviary;Psychic;Flying;110;83;70;112;70;65;Tinted Lens;Sheer Force;Fluffy;Lv. 34, Night
+Ogerpon Cornerstone;Grass;Rock;80;120;84;60;96;110;Sturdy;;Embody Aspect (Def);Cornerstone Mask
+Ogerpon Hearthflame;Grass;Fire;80;120;84;60;96;110;Mold Breaker;;Embody Aspect (Atk);Hearthflame Mask
+Ogerpon Wellspring;Grass;Water;80;120;84;60;96;110;Water Absorb;;Embody Aspect (SpD);Wellspring Mask
+Mega Chesnaught;Grass;Fighting;88;137;172;79;95;64;Spiked Shell;;;Chesnaughtite
+Mega Delphox;Fire;Psychic;85;69;72;149;120;129;Levitate;;;Delphoxite
+Mega Greninja;Water;Dark;72;125;77;133;81;142;Protean;;;Greninjite
+Mega Toucannon;Fire;Flying;80;140;95;95;95;80;Parental Bond;;;Toucannonite
+Mega Ampharos;Electric;Dragon;90;95;105;165;110;45;Mold Breaker;;;Ampharosite
+Mega Ribombee;Bug;Fairy;60;60;65;145;95;139;Fairy Aura;;;Ribombite
+Mega Gardevoir;Psychic;Fairy;68;85;65;165;135;100;Pixilate;;;Gardevoirite
+Mega Gallade;Psychic;Fighting;68;165;95;65;115;110;Inner Focus;;;Galladite
+Mega Gogoat;Grass;Ground;133;134;97;127;91;64;Stamina;;;Gogoatite
+Mega Mawile;Steel;Fairy;55;105;135;60;105;55;Huge Power;;;Mawilite
+Mega Mandibuzz;Dark;Flying;115;115;145;35;125;75;Scavenger;;;Mandibite
+Mega Aggron;Steel;;70;140;230;60;80;50;Filter;;;Aggronite
+Mega Heracross;Bug;Fighting;80;185;125;40;115;75;Skill Link;;;Heracronite
+Mega Banette;Ghost;Dark;74;165;75;93;83;75;Prankster;;;Banettite
+Mega Noctowl;Ghost;Flying;100;70;80;121;141;45;Analytic;;;Noctowlite
+Mega Gengar;Ghost;Poison;60;65;80;170;95;130;Shadow Tag;;;Gengarite
+Mega Houndoom;Dark;Fire;75;95;90;140;90;115;Solar Power;;;Houndoominite
+Mega Steelix;Steel;Ground;75;125;230;55;95;30;Sand Force;;;Steelixite
+Mega Wyrdeer;Normal;Psychic;103;120;97;140;115;50;Fur Coat;;;Wyrdeerite
+Mega Glalie;Ice;;90;120;100;120;90;100;Refrigerate;;;Glalitite
+Mega Froslass;Ice;Ghost;80;80;75;140;101;144;Intimidate;;;Froslassite
+Mega Copperajah;Steel;Normal;122;150;109;85;89;45;Super Luck;;;Copperajite
+Mega Tyrantrum;Ice;Dragon;92;131;159;59;99;81;Fluffy;;;Tyrantrite
+Mega Aurorus;Fairy;Ice;128;77;92;139;132;53;Prism Armor;;;Aurorite
+Mega Meganium;Grass;Fairy;100;92;115;143;115;80;Thick Layers;;;Meganiumite
+Mega Typhlosion;Fire;Ground;83;120;108;133;115;100;Dry Skin;;;Typhlosionite
+Mega Feraligatr;Water;Dragon;90;161;135;89;103;72;Strong Jaw;;;Feraligatite
+Mega Hawlucha;Fighting;Flying;78;117;115;74;93;123;Moxie;;;Hawluchite
+Mega Centiskorch;Fire;Bug;105;145;85;100;100;90;Tinted Lens;;;Centiskite
+Mega Cyclizar S;Dragon;Fighting;70;145;100;85;80;131;Moxie;;;Cyclizite S
+Mega Cyclizar V;Dragon;Electric;70;85;80;145;95;136;Electric Surge;;;Cyclizite V
+Mega Golisopod;Bug;Steel;75;155;170;70;120;40;Anger Shell;;;Golisopite
+Mega Raichu X;Electric;Fighting;80;130;90;90;90;130;Iron Fist;;;Raichuite X
+Mega Raichu Y;Electric;;80;90;65;125;100;150;Galvanize;;;Raichuite Y
+Mega Scizor;Bug;Steel;70;150;140;65;100;75;Technician;;;Scizorite
+Mega Crabominable;Fighting;Ice;102;147;122;62;107;53;Fluffy;;;Crabominabite
+Mega Medicham;Fighting;Psychic;80;103;85;90;85;107;Pure Power;;;Medichamite
+Mega Pangoro;Fighting;Dark;95;144;98;79;91;88;Nature`s Tools;;;Pangorite
+Mega Dragalge;Poison;Dragon;65;85;105;132;163;44;Analytic;;;Dragalgite
+Mega Chandelure;Ghost;Fire;70;65;110;175;120;100;Shadow Tag;;;Chandelurite
+Mega Heliolisk;Electric;Fire;62;75;72;159;104;119;Drought;;;Heliolite
+Mega Falinks;Fighting;Steel;65;135;135;70;65;100;Technician;;;Falinksite
+Mega Flygon;Bug;Dragon;80;120;90;135;90;110;Burrower;;;Flygonite
+Mega Tinkaton;Fairy;Steel;90;85;112;80;135;114;Huge Power;;;Tinkatite
+Mega Scrafty;Dark;Fighting;70;125;150;40;150;65;Filter;;;Scraftite
+Mega Camerupt;Fire;Ground;105;115;100;140;105;20;Sheer Force;;;Cameruptite
+Mega Gyarados;Water;Dark;95;155;109;70;130;81;Mold Breaker;;;Gyaradosite
+Mega Grimmsnarl;Dark;Fairy;95;160;105;85;95;70;Unseen Fist;;;Grimmsnarlite
+Mega Altaria;Dragon;Fairy;105;110;110;120;105;80;Pixilate;;;Altarianite
+Mega Lapras;Water;Ice;130;95;110;105;135;60;Drizzle;;;Laprasite
+Mega Victreebel;Grass;Poison;80;125;100;125;105;55;Corrosion;;;Victreebite
+Mega Aerodactyl;Rock;Flying;80;135;85;70;95;150;Tough Claws;;;Aerodactylite
+Mega Abomasnow;Grass;Ice;100;132;115;132;115;30;Snow Warning;;;Abomasite
+Mega Carracosta;Water;Rock;74;158;163;88;75;37;Strong Jaw;;;Carracositite
+Mega Archeops;Rock;Flying;75;165;85;110;75;140;Intimidate;;;Archeopsite
+Mega Tyranitar;Rock;Dark;100;164;150;95;120;71;Sand Stream;;;Tyranitarite
+Mega Dragonite;Dragon;Flying;91;144;105;150;110;100;Serene Grace;;;Dragonite-ite
+Primal Kyogre;Water;;100;150;90;180;160;90;Primordial Sea;;;Blue Orb
+Primal Groudon;Ground;Fire;100;180;160;150;90;90;Desolate Land;;;Red Orb
+Mega Rayquaza;Dragon;Flying;105;180;100;180;100;115;Delta Stream;;;Know Dragon Ascent

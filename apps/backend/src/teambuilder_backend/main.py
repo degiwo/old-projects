@@ -3,7 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from teambuilder_backend.routes.pokemon_router import router as pokemon_router
 
 # Import example game adapter register to load fixtures at startup
-import teambuilder_backend.games.example_game.register  # noqa: F401
+# import teambuilder_backend.games.example_game.register  # noqa: F401
+import teambuilder_backend.games.lazarus.register  # noqa: F401
 
 app = FastAPI()
 
