@@ -27,6 +27,7 @@ export interface Pokemon {
   types: string[];
   stats: Stats;
   movepool: Move[];
+  first_split: string | null;
 }
 
 @Component({
@@ -69,8 +70,8 @@ export class App {
     });
   }
 
-  // Search by criteria: types (comma-separated), min_total_stat, has_move
-  searchByCriteria(typesCsv: string, minTotal: string, hasMove: string) {
+  // Search by criteria: types (comma-separated), min_total_stat, has_move, split
+  searchByCriteria(typesCsv: string, minTotal: string, hasMove: string, split: string) {
     this.searchError.set(null);
     this.pokemons.set([]);
     this.searching.set(true);
@@ -89,6 +90,9 @@ export class App {
     }
     if (hasMove) {
       params.push(`has_move=${encodeURIComponent(hasMove)}`);
+    }
+    if (split && split.trim() !== '') {
+      params.push(`split=${encodeURIComponent(split)}`);
     }
     const q = params.length > 0 ? `?${params.join('&')}` : '';
     const url = `http://localhost:8000/pokemon/search${q}`;

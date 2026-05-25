@@ -71,7 +71,10 @@
     <label for="hasmove">Has move (substring):</label>
     <input id="hasmove" #hasMoveInput type="text" />
 
-    <button (click)="searchByCriteria(typesInput.value, minStatInput.value, hasMoveInput.value)">
+    <label for="split">Split (substring):</label>
+    <input id="split" #splitInput type="text" />
+
+    <button (click)="searchByCriteria(typesInput.value, minStatInput.value, hasMoveInput.value, splitInput.value)">
       Search
     </button>
 
@@ -110,6 +113,7 @@
               }}</span>
             </th>
             <th>Types</th>
+            <th>Split</th>
             <th (click)="changeSort('total')">
               Total Stats
               <span class="sort-indicator">{{
@@ -124,6 +128,7 @@
               <td>{{ p.name }}</td>
               <td>{{ p.id }}</td>
               <td>{{ p.types.join(', ') }}</td>
+              <td>{{ p.first_split || '' }}</td>
               <td>
                 {{
                   p.stats.hp +
