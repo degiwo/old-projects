@@ -4,14 +4,15 @@
   <div class="search-row">
     <section class="search-by-id">
       <h2>Search by ID/Name</h2>
-      <label for="pid">Pokémon ID:</label>
-      <input id="pid" #idInput type="number" />
+      <label for="pid">Pokémon ID or Name:</label>
+      <input id="pid" #idInput type="text" />
       <button (click)="fetchPokemon(idInput.value)">Submit</button>
 
       @if (pokemon()) {
         <div>
           <h2>{{ pokemon()!.name }} ({{ pokemon()!.id }})</h2>
           <p>Types: {{ pokemon()!.types.join(', ') }}</p>
+          <p>First split: {{ pokemon()!.first_split || '' }}</p>
           <h3>Stats</h3>
           <table>
             <tr>
@@ -61,14 +62,15 @@
 
     <section class="search-by-id">
       <h2>Search by ID/Name (Duplicate)</h2>
-      <label for="pid2">Pokémon ID:</label>
-      <input id="pid2" #idInput2 type="number" />
+      <label for="pid2">Pokémon ID or Name:</label>
+      <input id="pid2" #idInput2 type="text" />
       <button (click)="fetchPokemon2(idInput2.value)">Submit</button>
 
       @if (pokemon2()) {
         <div>
           <h2>{{ pokemon2()!.name }} ({{ pokemon2()!.id }})</h2>
           <p>Types: {{ pokemon2()!.types.join(', ') }}</p>
+          <p>First split: {{ pokemon2()!.first_split || '' }}</p>
           <h3>Stats</h3>
           <table>
             <tr>

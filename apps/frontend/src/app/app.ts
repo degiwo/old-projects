@@ -61,11 +61,20 @@ export class App {
   fetchPokemon(id: string) {
     this.error.set(null);
     this.pokemon.set(null);
-    if (!id) {
-      this.error.set('Please provide an id');
+    const raw = (id ?? '').trim();
+    if (!raw) {
+      this.error.set('Please provide an id or name');
       return;
     }
-    const url = `http://localhost:8000/pokemon?id=${encodeURIComponent(id)}`;
+    // Decide whether to send id or name: numeric-only => id, otherwise name
+    let url: string;
+    if (/^\d+$/.test(raw)) {
+      // treat as id
+      url = `http://localhost:8000/pokemon?id=${encodeURIComponent(parseInt(raw, 10))}`;
+    } else {
+      const name = raw.toLowerCase();
+      url = `http://localhost:8000/pokemon?name=${encodeURIComponent(name)}`;
+    }
     this.http.get<Pokemon>(url).subscribe({
       next: (res: Pokemon) => this.pokemon.set(res),
       error: () => {
@@ -78,11 +87,20 @@ export class App {
   fetchPokemon2(id: string) {
     this.error2.set(null);
     this.pokemon2.set(null);
-    if (!id) {
-      this.error2.set('Please provide an id');
+    const raw = (id ?? '').trim();
+    if (!raw) {
+      this.error2.set('Please provide an id or name');
       return;
     }
-    const url = `http://localhost:8000/pokemon?id=${encodeURIComponent(id)}`;
+    // Decide whether to send id or name: numeric-only => id, otherwise name
+    let url: string;
+    if (/^\d+$/.test(raw)) {
+      // treat as id
+      url = `http://localhost:8000/pokemon?id=${encodeURIComponent(parseInt(raw, 10))}`;
+    } else {
+      const name = raw.toLowerCase();
+      url = `http://localhost:8000/pokemon?name=${encodeURIComponent(name)}`;
+    }
     this.http.get<Pokemon>(url).subscribe({
       next: (res: Pokemon) => this.pokemon2.set(res),
       error: () => {
