@@ -1,0 +1,65 @@
+/* Basic table styles for sortable results */
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.results-table th,
+.results-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.results-table th {
+  cursor: pointer;
+  background: #f7f7f7;
+  user-select: none;
+}
+
+.results-table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.sort-indicator {
+  margin-left: 6px;
+  font-size: 0.9em;
+}
+
+.table-controls {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.pagination-controls button[disabled] {
+  opacity: 0.5;
+}
+
+/* Layout for the two search boxes */
+.search-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+@media (min-width: 700px) {
+  .search-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.search-by-id {
+  border: 1px solid #eee;
+  padding: 12px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.error {
+  color: #b00020;
+  margin-top: 8px;
+}
